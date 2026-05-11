@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node src/index.js",
     "dev": "node --watch src/index.js",
-    "build": "echo \"Build step not required\""
+    "build": "npm ci"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
